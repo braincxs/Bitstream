@@ -2,18 +2,22 @@ hello, I am Brian (16 years old)
 During exam, i keep seeing people using a EXPENSIVE mp3 player around RM200 (50$), and it's not even hard to build so I said why not build one and that's what i did :)
 And it was a lot of fun, pcb designing is a MUST TRY
 
-# BITSTREAM what Features:
-A compact mp3 player
-. A df player mini for the micro sd card max 32 GB of mp3 format music
-. A 2.2 inch tft screen that for display
-. an encoder to adjust the volume of the music
-. 4 mx cherry switches to navigate around the board
-. A audio jack and a speaker for the music
-rechargeable battery
 
 ## HOW THIS WAS MADE
 I used kicad to create custom footprints and symbols and i also used online 3d model to make my pcb easier to see in the 3d simulation
 
+
+# BITSTREAM what Features:
+A compact mp3 player
+- A df player mini for the micro sd card max 32 GB of mp3 format music
+- A 2.2 inch tft screen that for display
+- an encoder to adjust the volume of the music
+- 4 mx cherry switches to navigate around the board
+- A audio jack and a speaker for the music
+- rechargeable battery
+
+# Components needed for this project:
+| name | Amount needed|
 
 ## Versions that i went to
 ---
@@ -43,9 +47,6 @@ Deleted the mpu6050 added a buck converter and also a tp4060 to make the pcb abl
 ---
 
 <img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" /><img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
-
-
-
 
 
 ## AI DISCLOSURE
