@@ -16,11 +16,22 @@ rechargeable battery
 
 ## HOW THIS WAS MADE
 I used kicad to create custom footprints and symbols and i also used online 3d model to make my pcb easier to see in the 3d simulation
-<img width="571" height="442.5" alt="image" src="https://github.com/user-attachments/assets/2427309c-ee1e-470c-bcac-73c0a1b60ef0" />
 
 
 ## Versions that i went to
 Version 1: 
+This version contains a mpu6050. Originally, i wanted to use this to make it sleep when the mp3 player is facing downward but i think it's useless.
+This version is also not rechargeable.
 Due to my first time using kicad, i didn't know how to use global label and stuff so my wiring is very bad
+<img width="1142" height="885" alt="image" src="https://github.com/user-attachments/assets/1621b285-074c-40b8-9f7a-a46c994ec30b" />
+As you can see here i suggest people to learn more about the basic's of kicad
+
+Version 2: 
+Finally learn how to use global label and it took me a lot of time to do the wiring because all the wires are intertwine together
+Still have the same problem as version one but it's cleaner.
+<img width="1142" height="885" alt="image" src="https://github.com/user-attachments/assets/1621b285-074c-40b8-9f7a-a46c994ec30b" /> --------><img width="1047" height="860" alt="image" src="https://github.com/user-attachments/assets/3a43d7a6-85e6-4ee8-8678-6172ed7db5ab" />
+
+
+
 ## AI DISCLOSURE
 I did use some ai to ask about the safety of the project like what type of battery to use and should i add more resistor.
