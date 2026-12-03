@@ -19,6 +19,7 @@ I used kicad to create custom footprints and symbols and i also used online 3d m
 
 
 ## Versions that i went to
+---
 Version 1: 
 This version contains a mpu6050. Originally, i wanted to use this to make it sleep when the mp3 player is facing downward but i think it's useless.
 This version is also not rechargeable.
@@ -26,10 +27,24 @@ Due to my first time using kicad, i didn't know how to use global label and stuf
 <img width="1142" height="885" alt="image" src="https://github.com/user-attachments/assets/1621b285-074c-40b8-9f7a-a46c994ec30b" />
 As you can see here i suggest people to learn more about the basic's of kicad
 
+---
+
 Version 2: 
 Finally learn how to use global label and it took me a lot of time to do the wiring because all the wires are intertwine together
 Still have the same problem as version one but it's cleaner.
-<img width="1142" height="885" alt="image" src="https://github.com/user-attachments/assets/1621b285-074c-40b8-9f7a-a46c994ec30b" /> --------><img width="1047" height="860" alt="image" src="https://github.com/user-attachments/assets/3a43d7a6-85e6-4ee8-8678-6172ed7db5ab" />
+<img width="1047" height="860" alt="image" src="https://github.com/user-attachments/assets/3a43d7a6-85e6-4ee8-8678-6172ed7db5ab" />
+This is the pcb: 
+<img width="207" height="307" alt="image" src="https://github.com/user-attachments/assets/84db2c6f-2c5b-41ae-b5f6-a0dd65539e1b" />
+<img width="255" height="310" alt="image" src="https://github.com/user-attachments/assets/af0a2c2d-1037-444e-89be-06a5dcc778f9" />
+
+---
+
+Version 3: 
+Deleted the mpu6050 added a buck converter and also a tp4060 to make the pcb able to charge a lipo battery but still provide steady 5V supply. 
+<img width="1125" height="776" alt="image" src="https://github.com/user-attachments/assets/6eea5b6d-bd0c-43e7-a68f-4322664b7b84" />
+<img width="567" height="932" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" />
+<img width="572" height="912" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
+
 
 
 
