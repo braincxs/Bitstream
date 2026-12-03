@@ -31,8 +31,7 @@ Finally learn how to use global label and it took me a lot of time to do the wir
 Still have the same problem as version one but it's cleaner.
 <img width="1047" height="860" alt="image" src="https://github.com/user-attachments/assets/3a43d7a6-85e6-4ee8-8678-6172ed7db5ab" />
 This is the pcb: 
-<img width="414" height="614" alt="image" src="https://github.com/user-attachments/assets/84db2c6f-2c5b-41ae-b5f6-a0dd65539e1b" />
-<img width="510" height="620" alt="image" src="https://github.com/user-attachments/assets/af0a2c2d-1037-444e-89be-06a5dcc778f9" />
+<img width="414" height="614" alt="image" src="https://github.com/user-attachments/assets/84db2c6f-2c5b-41ae-b5f6-a0dd65539e1b" /><img width="510" height="620" alt="image" src="https://github.com/user-attachments/assets/af0a2c2d-1037-444e-89be-06a5dcc778f9" />
 
 ---
 
