@@ -39,8 +39,8 @@ This is the pcb:
 ### Version 3: 
 Deleted the mpu6050 added a buck converter and also a tp4060 to make the pcb able to charge a lipo battery but still provide steady 5V supply. 
 <img width="1125" height="776" alt="image" src="https://github.com/user-attachments/assets/6eea5b6d-bd0c-43e7-a68f-4322664b7b84" />
-<img width="567" height="932" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" />
-<img width="550" height="892" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
+<img width="517" height="882" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" />
+<img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
 
 
 
