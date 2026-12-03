@@ -42,7 +42,7 @@ Deleted the mpu6050 added a buck converter and also a tp4060 to make the pcb abl
 
 ---
 
-<img width="517" height="882" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" /><img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
+<img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" /><img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
 
 
 
