@@ -16,7 +16,7 @@ rechargeable battery
 
 ## HOW THIS WAS MADE
 I used kicad to create custom footprints and symbols and i also used online 3d model to make my pcb easier to see in the 3d simulation
-<img width="285.5" height="221.25" alt="image" src="https://github.com/user-attachments/assets/2427309c-ee1e-470c-bcac-73c0a1b60ef0" />
+<img width="571" height="442.5" alt="image" src="https://github.com/user-attachments/assets/2427309c-ee1e-470c-bcac-73c0a1b60ef0" />
 
 
 ## Versions that i went to
