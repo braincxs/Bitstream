@@ -18,6 +18,8 @@ A compact mp3 player
 
 # Components needed for this project:
 | name | Amount needed|
+| arduino nano| 1|
+
 
 ## Versions that i went to
 ---
