@@ -17,9 +17,22 @@ A compact mp3 player
 - rechargeable battery
 
 # Components needed for this project:
-| name | Amount needed|
-| --- | --- | 
-| arduino nano| 1 |
+| | name | Amount needed|
+| --- | --- | --- | 
+|1.| Aduino nano| x1 |
+|2.| DFPlayer Mini | x1 |
+|3.| 5V capacitor | x1 |
+|4.| Buck converter (XL6009) | x1 |
+|5.| Charging module (Tp4056) | x1 |
+|6.| 18650 rechargeable batter |x1|
+|7.| 2.2 tft screen (Ili9341) |x1|
+|8.| Audio jack port (cui sj-3523-smt) |x1|
+|9.| Speaker (8Ω, 3W) |x1|
+|10.| 1k resistor |x2|
+|11.| Diode (SOD 81)| x1|
+|12.| Power switch (os102011Ma1q)|x1|
+|13.| Rotary Encoder (EC11E)| x1 |
+|14.| Keyboard Switches (SW_Cherry MX 1U Plate)|x4|
 
 
 ## Versions that i went to
