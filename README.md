@@ -34,6 +34,10 @@ A compact mp3 player
 |13.| Rotary Encoder (EC11E)| x1 |
 |14.| Keyboard Switches (SW_Cherry MX 1U Plate)|x4|
 
+# How to install the project
+1. Download this as zip file and extract the file into your kicad porjects
+2. Go to File > open Projects > open bitstream.kicad_pro
+3. And now it is installed
 
 ## Versions that i went to
 ---
