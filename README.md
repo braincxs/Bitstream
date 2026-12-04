@@ -3,7 +3,7 @@ During exam, i keep seeing people using a EXPENSIVE mp3 player around RM200 (50$
 And it was a lot of fun, pcb designing is a MUST TRY
 
 
-## HOW THIS WAS MADE
+# HOW THIS WAS MADE
 I used kicad to create custom footprints and symbols and i also used online 3d model to make my pcb easier to see in the 3d simulation
 
 
@@ -39,7 +39,7 @@ A compact mp3 player
 2. Go to File > open Projects > open bitstream.kicad_pro
 3. And now it is installed
 
-## Versions that i went to
+# Versions that i went to
 ---
 ### Version 1: 
 This version contains a mpu6050. Originally, i wanted to use this to make it sleep when the mp3 player is facing downward but i think it's useless.
@@ -69,5 +69,5 @@ Deleted the mpu6050 added a buck converter and also a tp4060 to make the pcb abl
 <img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/fb39801a-3b0c-4fda-8b39-d991d5b9c441" /><img width="500" height="842" alt="image" src="https://github.com/user-attachments/assets/6d5f1518-b727-4538-bd30-ff095c4582f5" />
 
 
-## AI DISCLOSURE
+# AI DISCLOSURE
 I did use some ai to ask about the safety of the project like what type of battery to use and should i add more resistor.
