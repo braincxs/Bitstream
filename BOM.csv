@@ -1,5 +1,5 @@
 "Reference","Qty","Value","PRICE (RM)","LINK","Footprint"
-"C1","1","5V","","","Capacitor_SMD:C_0805_2012Metric"
+"C1","1","5V","0.41","https://www.digikey.my/en/products/detail/bourns-inc/CR0805-FX-7502ELF/3785109?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAPZQDaIAzAKxgUBMIAugL7OEOTkAMAHF1XS5gGLIA","Capacitor_SMD:C_0805_2012Metric"
 "DFPLAYER1","1","DFPLAYER-MINI","24.15","https://www.digikey.my/en/products/detail/dfrobot/DFR0299/6588463?s=N4IgTCBcDaICYDMAOAbAhgTwKYCcAEAtgJYB2RIAugL5A","mp3player:dfplayer"
 "J1","1","AudioJack3","4.09","https://www.digikey.my/en/products/detail/same-sky-formerly-cui-devices/SJ-3523-SMT-TR/281297?s=N4IgTCBcDaIMYFcCWACAzgKxAXQL5A","Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
 "J2","1","Battery","10.80","https://my.cytron.io/c-lithium-ion-rechargeable-battery-and-charger/p-3.7v-2200mah-18650-li-ion-battery","TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
@@ -16,3 +16,6 @@
 "U1","1","CR2013-MI2120","65.48","https://www.digikey.my/en/products/detail/sparkfun-electronics/COM-28379/26523955","Display:CR2013-MI2120"
 "A1","1","Arduino_Nano_v3.x","105.18","https://www.digikey.my/en/products/detail/arduino/A000005/2638989","Module:Arduino_Nano"
 "D1","1","1N5819","1.31","https://www.digikey.my/en/products/detail/taiwan-semiconductor-corporation/1N5819/7357079","Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+"PCB","5","","105.78","https://jlcpcb.com/"
+"","","","","",""
+"","","TOTAL","392.99",""
