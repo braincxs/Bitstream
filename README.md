@@ -38,6 +38,8 @@ A compact mp3 player
 1. Download this as zip file and extract the file into your kicad porjects
 2. Go to File > open Projects > open bitstream.kicad_pro
 3. And now it is installed
+4. Note : mp3player.pretty is all the custom files
+
 
 # Versions that i went to
 ---
